@@ -421,7 +421,7 @@
 		"BackgroundType": {
 			"Values": [
 				"None",
-				"Unkown",
+				"Unknown",
 				"Disable",
 				"Auto",
 				"Mica",

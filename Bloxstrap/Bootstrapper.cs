@@ -961,7 +961,7 @@ namespace Bloxstrap
             try
             {
 #if DEBUG_UPDATER
-                string downloadLocation = Path.Combine(Paths.TempUpdates, "Bloxstrap.exe");
+                string downloadLocation = Path.Combine(Paths.TempUpdates, "Teststrap.exe");
 
                 Directory.CreateDirectory(Paths.TempUpdates);
 
