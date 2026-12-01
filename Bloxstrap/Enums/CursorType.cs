@@ -7,15 +7,18 @@
         Default,
 
         [EnumSort(Order = 2)]
-        Inverted,
+        macOS,
 
         [EnumSort(Order = 3)]
-        Accuracy,
+        Inverted,
 
         [EnumSort(Order = 4)]
-        From2013,
+        Accuracy,
 
         [EnumSort(Order = 5)]
+        From2013,
+
+        [EnumSort(Order = 6)]
         From2006
     }
 }

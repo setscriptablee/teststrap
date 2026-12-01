@@ -117,6 +117,15 @@ namespace Bloxstrap.UI.ViewModels.Settings
                     { @"content\textures\Cursors\KeyboardMouse\IBeamCursor.png", "Cursor.Accuracy.IBeamCursor.png" },
                     { @"content\textures\MouseLockedCursor.png", "Cursor.Accuracy.MouseLockedCursor.png" }
                 }
+            },
+            {
+                Enums.CursorType.macOS, new()
+                {
+                    { @"content\textures\Cursors\KeyboardMouse\ArrowCursor.png",    "Cursor.macOS.ArrowCursor.png"    },
+                    { @"content\textures\Cursors\KeyboardMouse\ArrowFarCursor.png", "Cursor.macOS.ArrowFarCursor.png" },
+                    { @"content\textures\Cursors\KeyboardMouse\IBeamCursor.png", "Cursor.macOS.IBeamCursor.png" },
+                    { @"content\textures\MouseLockedCursor.png", "Cursor.macOS.MouseLockedCursor.png" }
+                }
             }
         });
 

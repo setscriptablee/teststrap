@@ -65,6 +65,10 @@
 	<EmbeddedResource Include="Resources\Mods\Cursor\Accuracy\ArrowFarCursor.png" />
 	<EmbeddedResource Include="Resources\Mods\Cursor\Accuracy\IBeamCursor.png" />
 	<EmbeddedResource Include="Resources\Mods\Cursor\Accuracy\MouseLockedCursor.png" />
+	<EmbeddedResource Include="Resources\Mods\Cursor\macOS\ArrowCursor.png" />
+	<EmbeddedResource Include="Resources\Mods\Cursor\macOS\ArrowFarCursor.png" />
+	<EmbeddedResource Include="Resources\Mods\Cursor\macOS\IBeamCursor.png" />
+	<EmbeddedResource Include="Resources\Mods\Cursor\macOS\MouseLockedCursor.png" />
     <EmbeddedResource Include="Resources\Mods\Sounds\OldGetUp.mp3" />
     <EmbeddedResource Include="Resources\Mods\Sounds\OldJump.mp3" />
     <EmbeddedResource Include="Resources\Mods\Sounds\OldWalk.mp3" />
