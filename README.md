@@ -1,6 +1,6 @@
 adding random features
 
-[Current release, latest release](https://github.com/sufferedsuccess/teststrap/releases/v3.0.1.2)<br>
+[Current release, latest release](https://github.com/sufferedsuccess/teststrap/releases/latest)<br>
 
 <div align="center">
 
@@ -9,10 +9,10 @@ adding random features
 
 </div>
 
-[badge-discord]: https://img.shields.io/badge/sufferedsuccess-444444
+[badge-discord]: https://img.shields.io/badge/setscriptable-1b1a1d
 
 [discord-user]:  https://discord.com/users/1358412678783045777
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=pizzaboxer/bloxstrap,returnrqt/fishstrap,froststrap/froststrap&type=date&legend=top-left&theme=dark)](https://www.star-history.com/#pizzaboxer/bloxstrap&returnrqt/fishstrap&froststrap/froststrap&type=date&legend=top-left&theme=dark)
+[![Star History Chart](https://api.star-history.com/svg?repos=selvoxel/corestrap,returnrqt/fishstrap,froststrap/froststrap&type=date&legend=top-left&theme=dark)](https://www.star-history.com/#selvoxel/corestrap&returnrqt/fishstrap&froststrap/froststrap&type=date&legend=top-left&theme=dark)
